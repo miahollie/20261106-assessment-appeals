@@ -60,424 +60,434 @@
 58,Brentwood Boro,2024,29
 59,Brentwood Boro,2025,18
 60,Brentwood Boro,2026,32
-61,Carlynton,2015,58
-62,Carlynton,2016,92
-63,Carlynton,2017,97
-64,Carlynton,2018,110
-65,Carlynton,2019,130
-66,Carlynton,2020,158
-67,Carlynton,2021,191
-68,Carlynton,2022,264
-69,Carlynton,2023,127
-70,Carlynton,2024,59
-71,Carlynton,2025,20
-72,Carlynton,2026,46
-73,Carlynton,2027,33
-74,Chartiers Valley,2015,63
-75,Chartiers Valley,2016,44
-76,Chartiers Valley,2017,74
-77,Chartiers Valley,2018,74
-78,Chartiers Valley,2019,103
-79,Chartiers Valley,2020,140
-80,Chartiers Valley,2021,259
-81,Chartiers Valley,2022,313
-82,Chartiers Valley,2023,108
-83,Chartiers Valley,2024,35
-84,Chartiers Valley,2025,37
-85,Chartiers Valley,2026,68
-86,Chartiers Valley,2027,7
-87,Clairton City,2020,1
-88,Clairton City,2022,1
-89,Cornell,2015,26
-90,Cornell,2016,31
-91,Cornell,2017,31
-92,Cornell,2018,44
-93,Cornell,2019,54
-94,Cornell,2020,64
-95,Cornell,2021,78
-96,Cornell,2022,124
-97,Cornell,2023,64
-98,Cornell,2024,35
-99,Cornell,2025,11
-100,Cornell,2026,14
-101,Cornell,2027,2
-102,Deer Lakes,2021,3
-103,Deer Lakes,2022,143
-104,Deer Lakes,2023,79
-105,Deer Lakes,2024,35
-106,Deer Lakes,2025,30
-107,Deer Lakes,2026,40
-108,Duquesne City,2021,56
-109,Duquesne City,2022,53
-110,Duquesne City,2023,23
-111,Duquesne City,2024,16
-112,Duquesne City,2025,9
-113,Duquesne City,2026,16
-114,Duquesne City,2027,5
-115,East Allegheny,2016,17
-116,East Allegheny,2019,42
-117,East Allegheny,2020,24
-118,East Allegheny,2021,19
-119,East Allegheny,2022,81
-120,East Allegheny,2024,31
-121,East Allegheny,2025,14
-122,East Allegheny,2026,23
-123,Elizabeth Forward,2017,184
-124,Elizabeth Forward,2018,42
-125,Elizabeth Forward,2019,81
-126,Elizabeth Forward,2020,76
-127,Elizabeth Forward,2021,104
-128,Elizabeth Forward,2022,134
-129,Elizabeth Forward,2023,55
-130,Elizabeth Forward,2024,30
-131,Elizabeth Forward,2025,38
-132,Elizabeth Forward,2026,27
-133,Elizabeth Forward,2027,12
-134,Fox Chapel Area,2015,143
-135,Fox Chapel Area,2016,205
-136,Fox Chapel Area,2017,198
-137,Fox Chapel Area,2018,196
-138,Fox Chapel Area,2019,330
-139,Fox Chapel Area,2020,266
-140,Fox Chapel Area,2021,334
-141,Fox Chapel Area,2022,381
-142,Fox Chapel Area,2023,231
-143,Fox Chapel Area,2024,128
-144,Fox Chapel Area,2025,77
-145,Fox Chapel Area,2026,77
-146,Fox Chapel Area,2027,38
-147,Gateway,2015,54
-148,Gateway,2016,59
-149,Gateway,2017,46
-150,Gateway,2018,55
-151,Gateway,2019,107
-152,Gateway,2020,121
-153,Gateway,2021,184
-154,Gateway,2022,341
-155,Gateway,2023,135
-156,Gateway,2024,49
-157,Gateway,2025,55
-158,Gateway,2026,50
-159,Hampton Township,2015,64
-160,Hampton Township,2016,64
-161,Hampton Township,2017,68
-162,Hampton Township,2018,79
-163,Hampton Township,2019,87
-164,Hampton Township,2020,109
-165,Hampton Township,2021,134
-166,Hampton Township,2022,202
-167,Hampton Township,2023,75
-168,Hampton Township,2024,21
-169,Hampton Township,2025,5
-170,Hampton Township,2026,15
-171,Hampton Township,2027,1
-172,Highlands,2015,32
-173,Highlands,2016,13
-174,Highlands,2017,29
-175,Highlands,2018,42
-176,Highlands,2019,52
-177,Highlands,2020,74
-178,Highlands,2021,114
-179,Highlands,2022,169
-180,Highlands,2023,138
-181,Highlands,2024,58
-182,Highlands,2025,36
-183,Highlands,2026,71
-184,Keystone Oaks,2015,49
-185,Keystone Oaks,2016,95
-186,Keystone Oaks,2017,62
-187,Keystone Oaks,2018,100
-188,Keystone Oaks,2019,192
-189,Keystone Oaks,2020,176
-190,Keystone Oaks,2021,277
-191,Keystone Oaks,2022,273
-192,Keystone Oaks,2023,121
-193,Keystone Oaks,2024,97
-194,Keystone Oaks,2025,58
-195,Keystone Oaks,2026,68
-196,Keystone Oaks,2027,24
-197,McKeesport Area,2022,1
-198,Montour,2015,147
-199,Montour,2016,211
-200,Montour,2017,207
-201,Montour,2018,140
-202,Montour,2019,143
-203,Montour,2020,191
-204,Montour,2021,313
-205,Montour,2022,217
-206,Montour,2023,99
-207,Montour,2024,40
-208,Montour,2025,21
-209,Montour,2026,35
-210,Montour,2027,4
-211,Moon Area,2015,115
-212,Moon Area,2016,263
-213,Moon Area,2017,195
-214,Moon Area,2018,62
-215,Moon Area,2019,137
-216,Moon Area,2020,222
-217,Moon Area,2021,334
-218,Moon Area,2022,113
-219,Moon Area,2023,100
-220,Moon Area,2024,54
-221,Moon Area,2025,27
-222,Moon Area,2026,48
-223,Mt Lebanon,2015,2
-224,Mt Lebanon,2016,4
-225,Mt Lebanon,2017,4
-226,Mt Lebanon,2018,2
-227,Mt Lebanon,2019,2
-228,Mt Lebanon,2020,3
-229,Mt Lebanon,2021,14
-230,Mt Lebanon,2022,3
-231,Mt Lebanon,2023,1
-232,Mt Lebanon,2026,193
-233,Mt Lebanon,2027,9
-234,North Allegheny,2015,395
-235,North Allegheny,2016,458
-236,North Allegheny,2017,317
-237,North Allegheny,2018,400
-238,North Allegheny,2019,512
-239,North Allegheny,2020,582
-240,North Allegheny,2021,685
-241,North Allegheny,2022,530
-242,North Allegheny,2023,380
-243,North Allegheny,2024,187
-244,North Allegheny,2025,69
-245,North Allegheny,2026,93
-246,North Hills,2015,1
-247,North Hills,2017,2
-248,North Hills,2019,3
-249,North Hills,2020,1
-250,North Hills,2023,228
-251,North Hills,2024,33
-252,North Hills,2027,50
-253,Northgate,2015,58
-254,Northgate,2016,74
-255,Northgate,2017,78
-256,Northgate,2018,111
-257,Northgate,2019,154
-258,Northgate,2020,154
-259,Northgate,2021,137
-260,Northgate,2022,249
-261,Northgate,2023,119
-262,Northgate,2024,84
-263,Northgate,2025,31
-264,Northgate,2026,72
-265,Northgate,2027,41
-266,Penn Hills Twp,2015,43
-267,Penn Hills Twp,2016,72
-268,Penn Hills Twp,2017,81
-269,Penn Hills Twp,2018,102
-270,Penn Hills Twp,2019,148
-271,Penn Hills Twp,2020,145
-272,Penn Hills Twp,2021,311
-273,Penn Hills Twp,2022,516
-274,Penn Hills Twp,2023,338
-275,Penn Hills Twp,2024,129
-276,Penn Hills Twp,2025,64
-277,Penn Hills Twp,2026,114
-278,Penn Hills Twp,2027,43
-279,Pine-Richland,2015,181
-280,Pine-Richland,2016,114
-281,Pine-Richland,2017,83
-282,Pine-Richland,2018,104
-283,Pine-Richland,2019,175
-284,Pine-Richland,2020,177
-285,Pine-Richland,2021,247
-286,Pine-Richland,2022,343
-287,Pine-Richland,2023,84
-288,Pine-Richland,2024,30
-289,Pine-Richland,2025,29
-290,Pine-Richland,2026,36
-291,Pine-Richland,2027,1
-292,Pittsburgh,2015,216
-293,Pittsburgh,2016,218
-294,Pittsburgh,2017,580
-295,Pittsburgh,2018,356
-296,Pittsburgh,2019,459
-297,Pittsburgh,2020,479
-298,Pittsburgh,2021,543
-299,Pittsburgh,2022,1313
-300,Pittsburgh,2023,711
-301,Pittsburgh,2024,407
-302,Pittsburgh,2025,215
-303,Pittsburgh,2026,365
-304,Pittsburgh,2027,116
-305,Plum Boro,2015,98
-306,Plum Boro,2016,166
-307,Plum Boro,2017,97
-308,Plum Boro,2018,76
-309,Plum Boro,2019,101
-310,Plum Boro,2020,123
-311,Plum Boro,2021,194
-312,Plum Boro,2022,276
-313,Plum Boro,2023,122
-314,Plum Boro,2024,41
-315,Plum Boro,2025,23
-316,Plum Boro,2026,34
-317,Plum Boro,2027,10
-318,Quaker Valley,2015,72
-319,Quaker Valley,2016,85
-320,Quaker Valley,2017,82
-321,Quaker Valley,2018,102
-322,Quaker Valley,2019,151
-323,Quaker Valley,2020,128
-324,Quaker Valley,2021,169
-325,Quaker Valley,2022,149
-326,Quaker Valley,2023,94
-327,Quaker Valley,2024,34
-328,Quaker Valley,2025,20
-329,Quaker Valley,2026,48
-330,Quaker Valley,2027,5
-331,Riverview,2015,77
-332,Riverview,2016,55
-333,Riverview,2017,72
-334,Riverview,2018,74
-335,Riverview,2019,81
-336,Riverview,2020,107
-337,Riverview,2021,115
-338,Riverview,2022,123
-339,Riverview,2023,68
-340,Riverview,2024,59
-341,Riverview,2025,49
-342,Riverview,2026,31
-343,Riverview,2027,8
-344,Shaler Area,2015,8
-345,Shaler Area,2016,84
-346,Shaler Area,2017,104
-347,Shaler Area,2018,257
-348,Shaler Area,2019,345
-349,Shaler Area,2020,379
-350,Shaler Area,2021,454
-351,Shaler Area,2022,348
-352,Shaler Area,2023,301
-353,Shaler Area,2024,178
-354,Shaler Area,2025,94
-355,Shaler Area,2026,182
-356,Shaler Area,2027,4
-357,South Allegheny,2015,12
-358,South Allegheny,2016,28
-359,South Allegheny,2017,21
-360,South Allegheny,2018,32
-361,South Allegheny,2019,36
-362,South Allegheny,2020,47
-363,South Allegheny,2021,35
-364,South Allegheny,2022,92
-365,South Allegheny,2023,47
-366,South Allegheny,2024,41
-367,South Allegheny,2025,20
-368,South Allegheny,2026,31
-369,South Fayette Twp,2015,54
-370,South Fayette Twp,2016,115
-371,South Fayette Twp,2017,94
-372,South Fayette Twp,2018,99
-373,South Fayette Twp,2019,172
-374,South Fayette Twp,2020,165
-375,South Fayette Twp,2021,210
-376,South Fayette Twp,2022,142
-377,South Fayette Twp,2023,73
-378,South Fayette Twp,2024,40
-379,South Fayette Twp,2025,19
-380,South Fayette Twp,2026,42
-381,South Fayette Twp,2027,1
-382,South Park,2015,56
-383,South Park,2016,109
-384,South Park,2017,84
-385,South Park,2018,96
-386,South Park,2019,127
-387,South Park,2020,128
-388,South Park,2021,198
-389,South Park,2022,203
-390,South Park,2023,126
-391,South Park,2024,39
-392,South Park,2025,13
-393,South Park,2026,39
-394,Steel Valley,2016,1
-395,Steel Valley,2019,1
-396,Steel Valley,2020,70
-397,Steel Valley,2021,51
-398,Steel Valley,2022,214
-399,Steel Valley,2023,59
-400,Steel Valley,2024,48
-401,Steel Valley,2025,33
-402,Steel Valley,2026,23
-403,Sto-Rox,2015,16
-404,Sto-Rox,2016,25
-405,Sto-Rox,2017,21
-406,Sto-Rox,2018,30
-407,Sto-Rox,2019,31
-408,Sto-Rox,2020,47
-409,Sto-Rox,2021,58
-410,Sto-Rox,2022,117
-411,Sto-Rox,2023,110
-412,Sto-Rox,2024,35
-413,Sto-Rox,2025,36
-414,Sto-Rox,2026,55
-415,Sto-Rox,2027,8
-416,Upper St Clair,2015,151
-417,Upper St Clair,2016,188
-418,Upper St Clair,2017,152
-419,Upper St Clair,2018,165
-420,Upper St Clair,2019,225
-421,Upper St Clair,2020,169
-422,Upper St Clair,2021,275
-423,Upper St Clair,2022,249
-424,Upper St Clair,2023,163
-425,Upper St Clair,2024,32
-426,Upper St Clair,2025,23
-427,Upper St Clair,2026,29
-428,West Allegheny,2015,129
-429,West Allegheny,2016,188
-430,West Allegheny,2017,157
-431,West Allegheny,2018,186
-432,West Allegheny,2019,248
-433,West Allegheny,2020,237
-434,West Allegheny,2021,318
-435,West Allegheny,2022,260
-436,West Allegheny,2023,159
-437,West Allegheny,2024,73
-438,West Allegheny,2025,35
-439,West Allegheny,2026,54
-440,West Jefferson Hills,2015,111
-441,West Jefferson Hills,2016,75
-442,West Jefferson Hills,2017,74
-443,West Jefferson Hills,2018,83
-444,West Jefferson Hills,2019,135
-445,West Jefferson Hills,2020,158
-446,West Jefferson Hills,2021,199
-447,West Jefferson Hills,2022,230
-448,West Jefferson Hills,2023,148
-449,West Jefferson Hills,2024,37
-450,West Jefferson Hills,2025,20
-451,West Jefferson Hills,2026,47
-452,West Mifflin Area,2021,121
-453,West Mifflin Area,2022,170
-454,West Mifflin Area,2023,144
-455,West Mifflin Area,2024,63
-456,West Mifflin Area,2025,26
-457,West Mifflin Area,2026,36
-458,Wilkinsburg Boro,2015,11
-459,Wilkinsburg Boro,2016,36
-460,Wilkinsburg Boro,2017,85
-461,Wilkinsburg Boro,2018,60
-462,Wilkinsburg Boro,2019,87
-463,Wilkinsburg Boro,2020,79
-464,Wilkinsburg Boro,2021,107
-465,Wilkinsburg Boro,2022,79
-466,Wilkinsburg Boro,2023,102
-467,Wilkinsburg Boro,2024,61
-468,Wilkinsburg Boro,2025,27
-469,Wilkinsburg Boro,2026,71
-470,Wilkinsburg Boro,2027,3
-471,Woodland Hills,2016,49
-472,Woodland Hills,2017,131
-473,Woodland Hills,2018,130
-474,Woodland Hills,2019,217
-475,Woodland Hills,2020,240
-476,Woodland Hills,2021,340
-477,Woodland Hills,2022,449
-478,Woodland Hills,2023,247
-479,Woodland Hills,2024,170
-480,Woodland Hills,2026,173
-481,Woodland Hills,2027,3
+61,Brentwood Boro,2027,1
+62,Carlynton,2015,58
+63,Carlynton,2016,92
+64,Carlynton,2017,97
+65,Carlynton,2018,110
+66,Carlynton,2019,130
+67,Carlynton,2020,158
+68,Carlynton,2021,191
+69,Carlynton,2022,264
+70,Carlynton,2023,127
+71,Carlynton,2024,59
+72,Carlynton,2025,20
+73,Carlynton,2026,46
+74,Carlynton,2027,33
+75,Chartiers Valley,2015,63
+76,Chartiers Valley,2016,44
+77,Chartiers Valley,2017,74
+78,Chartiers Valley,2018,74
+79,Chartiers Valley,2019,103
+80,Chartiers Valley,2020,140
+81,Chartiers Valley,2021,259
+82,Chartiers Valley,2022,313
+83,Chartiers Valley,2023,108
+84,Chartiers Valley,2024,35
+85,Chartiers Valley,2025,37
+86,Chartiers Valley,2026,68
+87,Chartiers Valley,2027,7
+88,Clairton City,2020,1
+89,Clairton City,2022,1
+90,Cornell,2015,26
+91,Cornell,2016,31
+92,Cornell,2017,31
+93,Cornell,2018,44
+94,Cornell,2019,54
+95,Cornell,2020,64
+96,Cornell,2021,78
+97,Cornell,2022,124
+98,Cornell,2023,64
+99,Cornell,2024,35
+100,Cornell,2025,11
+101,Cornell,2026,14
+102,Cornell,2027,2
+103,Deer Lakes,2021,3
+104,Deer Lakes,2022,143
+105,Deer Lakes,2023,79
+106,Deer Lakes,2024,35
+107,Deer Lakes,2025,30
+108,Deer Lakes,2026,40
+109,Duquesne City,2021,56
+110,Duquesne City,2022,53
+111,Duquesne City,2023,23
+112,Duquesne City,2024,16
+113,Duquesne City,2025,9
+114,Duquesne City,2026,16
+115,Duquesne City,2027,7
+116,East Allegheny,2016,17
+117,East Allegheny,2019,42
+118,East Allegheny,2020,24
+119,East Allegheny,2021,19
+120,East Allegheny,2022,81
+121,East Allegheny,2024,31
+122,East Allegheny,2025,14
+123,East Allegheny,2026,23
+124,Elizabeth Forward,2017,184
+125,Elizabeth Forward,2018,42
+126,Elizabeth Forward,2019,81
+127,Elizabeth Forward,2020,76
+128,Elizabeth Forward,2021,104
+129,Elizabeth Forward,2022,134
+130,Elizabeth Forward,2023,55
+131,Elizabeth Forward,2024,30
+132,Elizabeth Forward,2025,38
+133,Elizabeth Forward,2026,27
+134,Elizabeth Forward,2027,18
+135,Fox Chapel Area,2015,143
+136,Fox Chapel Area,2016,205
+137,Fox Chapel Area,2017,198
+138,Fox Chapel Area,2018,196
+139,Fox Chapel Area,2019,330
+140,Fox Chapel Area,2020,266
+141,Fox Chapel Area,2021,334
+142,Fox Chapel Area,2022,381
+143,Fox Chapel Area,2023,231
+144,Fox Chapel Area,2024,128
+145,Fox Chapel Area,2025,77
+146,Fox Chapel Area,2026,77
+147,Fox Chapel Area,2027,39
+148,Gateway,2015,54
+149,Gateway,2016,59
+150,Gateway,2017,46
+151,Gateway,2018,55
+152,Gateway,2019,107
+153,Gateway,2020,121
+154,Gateway,2021,184
+155,Gateway,2022,341
+156,Gateway,2023,135
+157,Gateway,2024,49
+158,Gateway,2025,55
+159,Gateway,2026,50
+160,Hampton Township,2015,64
+161,Hampton Township,2016,64
+162,Hampton Township,2017,68
+163,Hampton Township,2018,79
+164,Hampton Township,2019,87
+165,Hampton Township,2020,109
+166,Hampton Township,2021,134
+167,Hampton Township,2022,202
+168,Hampton Township,2023,75
+169,Hampton Township,2024,21
+170,Hampton Township,2025,5
+171,Hampton Township,2026,15
+172,Hampton Township,2027,1
+173,Highlands,2015,32
+174,Highlands,2016,13
+175,Highlands,2017,29
+176,Highlands,2018,42
+177,Highlands,2019,52
+178,Highlands,2020,74
+179,Highlands,2021,114
+180,Highlands,2022,169
+181,Highlands,2023,138
+182,Highlands,2024,58
+183,Highlands,2025,36
+184,Highlands,2026,71
+185,Highlands,2027,1
+186,Keystone Oaks,2015,49
+187,Keystone Oaks,2016,95
+188,Keystone Oaks,2017,62
+189,Keystone Oaks,2018,100
+190,Keystone Oaks,2019,192
+191,Keystone Oaks,2020,176
+192,Keystone Oaks,2021,277
+193,Keystone Oaks,2022,273
+194,Keystone Oaks,2023,121
+195,Keystone Oaks,2024,97
+196,Keystone Oaks,2025,58
+197,Keystone Oaks,2026,68
+198,Keystone Oaks,2027,26
+199,McKeesport Area,2022,1
+200,Montour,2015,147
+201,Montour,2016,211
+202,Montour,2017,207
+203,Montour,2018,140
+204,Montour,2019,143
+205,Montour,2020,191
+206,Montour,2021,313
+207,Montour,2022,217
+208,Montour,2023,99
+209,Montour,2024,40
+210,Montour,2025,21
+211,Montour,2026,35
+212,Montour,2027,4
+213,Moon Area,2015,115
+214,Moon Area,2016,263
+215,Moon Area,2017,195
+216,Moon Area,2018,62
+217,Moon Area,2019,137
+218,Moon Area,2020,222
+219,Moon Area,2021,334
+220,Moon Area,2022,113
+221,Moon Area,2023,100
+222,Moon Area,2024,54
+223,Moon Area,2025,27
+224,Moon Area,2026,48
+225,Mt Lebanon,2015,2
+226,Mt Lebanon,2016,4
+227,Mt Lebanon,2017,4
+228,Mt Lebanon,2018,2
+229,Mt Lebanon,2019,2
+230,Mt Lebanon,2020,3
+231,Mt Lebanon,2021,14
+232,Mt Lebanon,2022,3
+233,Mt Lebanon,2023,1
+234,Mt Lebanon,2026,193
+235,Mt Lebanon,2027,9
+236,North Allegheny,2015,395
+237,North Allegheny,2016,458
+238,North Allegheny,2017,317
+239,North Allegheny,2018,400
+240,North Allegheny,2019,512
+241,North Allegheny,2020,582
+242,North Allegheny,2021,685
+243,North Allegheny,2022,530
+244,North Allegheny,2023,380
+245,North Allegheny,2024,187
+246,North Allegheny,2025,69
+247,North Allegheny,2026,93
+248,North Allegheny,2027,1
+249,North Hills,2015,1
+250,North Hills,2017,2
+251,North Hills,2019,3
+252,North Hills,2020,1
+253,North Hills,2023,228
+254,North Hills,2024,33
+255,North Hills,2027,52
+256,Northgate,2015,58
+257,Northgate,2016,74
+258,Northgate,2017,78
+259,Northgate,2018,111
+260,Northgate,2019,154
+261,Northgate,2020,154
+262,Northgate,2021,137
+263,Northgate,2022,249
+264,Northgate,2023,119
+265,Northgate,2024,84
+266,Northgate,2025,31
+267,Northgate,2026,72
+268,Northgate,2027,46
+269,Penn Hills Twp,2015,43
+270,Penn Hills Twp,2016,72
+271,Penn Hills Twp,2017,81
+272,Penn Hills Twp,2018,102
+273,Penn Hills Twp,2019,148
+274,Penn Hills Twp,2020,145
+275,Penn Hills Twp,2021,311
+276,Penn Hills Twp,2022,516
+277,Penn Hills Twp,2023,338
+278,Penn Hills Twp,2024,129
+279,Penn Hills Twp,2025,64
+280,Penn Hills Twp,2026,114
+281,Penn Hills Twp,2027,44
+282,Pine-Richland,2015,181
+283,Pine-Richland,2016,114
+284,Pine-Richland,2017,83
+285,Pine-Richland,2018,104
+286,Pine-Richland,2019,175
+287,Pine-Richland,2020,177
+288,Pine-Richland,2021,247
+289,Pine-Richland,2022,343
+290,Pine-Richland,2023,84
+291,Pine-Richland,2024,30
+292,Pine-Richland,2025,29
+293,Pine-Richland,2026,36
+294,Pine-Richland,2027,1
+295,Pittsburgh,2015,216
+296,Pittsburgh,2016,218
+297,Pittsburgh,2017,580
+298,Pittsburgh,2018,356
+299,Pittsburgh,2019,459
+300,Pittsburgh,2020,479
+301,Pittsburgh,2021,543
+302,Pittsburgh,2022,1313
+303,Pittsburgh,2023,711
+304,Pittsburgh,2024,407
+305,Pittsburgh,2025,215
+306,Pittsburgh,2026,365
+307,Pittsburgh,2027,164
+308,Plum Boro,2015,98
+309,Plum Boro,2016,166
+310,Plum Boro,2017,97
+311,Plum Boro,2018,76
+312,Plum Boro,2019,101
+313,Plum Boro,2020,123
+314,Plum Boro,2021,194
+315,Plum Boro,2022,276
+316,Plum Boro,2023,122
+317,Plum Boro,2024,41
+318,Plum Boro,2025,23
+319,Plum Boro,2026,34
+320,Plum Boro,2027,10
+321,Quaker Valley,2015,72
+322,Quaker Valley,2016,85
+323,Quaker Valley,2017,82
+324,Quaker Valley,2018,102
+325,Quaker Valley,2019,151
+326,Quaker Valley,2020,128
+327,Quaker Valley,2021,169
+328,Quaker Valley,2022,149
+329,Quaker Valley,2023,94
+330,Quaker Valley,2024,34
+331,Quaker Valley,2025,20
+332,Quaker Valley,2026,48
+333,Quaker Valley,2027,7
+334,Riverview,2015,77
+335,Riverview,2016,55
+336,Riverview,2017,72
+337,Riverview,2018,74
+338,Riverview,2019,81
+339,Riverview,2020,107
+340,Riverview,2021,115
+341,Riverview,2022,123
+342,Riverview,2023,68
+343,Riverview,2024,59
+344,Riverview,2025,49
+345,Riverview,2026,31
+346,Riverview,2027,8
+347,Shaler Area,2015,8
+348,Shaler Area,2016,84
+349,Shaler Area,2017,104
+350,Shaler Area,2018,257
+351,Shaler Area,2019,345
+352,Shaler Area,2020,379
+353,Shaler Area,2021,454
+354,Shaler Area,2022,348
+355,Shaler Area,2023,301
+356,Shaler Area,2024,178
+357,Shaler Area,2025,94
+358,Shaler Area,2026,182
+359,Shaler Area,2027,8
+360,South Allegheny,2015,12
+361,South Allegheny,2016,28
+362,South Allegheny,2017,21
+363,South Allegheny,2018,32
+364,South Allegheny,2019,36
+365,South Allegheny,2020,47
+366,South Allegheny,2021,35
+367,South Allegheny,2022,92
+368,South Allegheny,2023,47
+369,South Allegheny,2024,41
+370,South Allegheny,2025,20
+371,South Allegheny,2026,31
+372,South Allegheny,2027,1
+373,South Fayette Twp,2015,54
+374,South Fayette Twp,2016,115
+375,South Fayette Twp,2017,94
+376,South Fayette Twp,2018,99
+377,South Fayette Twp,2019,172
+378,South Fayette Twp,2020,165
+379,South Fayette Twp,2021,210
+380,South Fayette Twp,2022,142
+381,South Fayette Twp,2023,73
+382,South Fayette Twp,2024,40
+383,South Fayette Twp,2025,19
+384,South Fayette Twp,2026,42
+385,South Fayette Twp,2027,1
+386,South Park,2015,56
+387,South Park,2016,109
+388,South Park,2017,84
+389,South Park,2018,96
+390,South Park,2019,127
+391,South Park,2020,128
+392,South Park,2021,198
+393,South Park,2022,203
+394,South Park,2023,126
+395,South Park,2024,39
+396,South Park,2025,13
+397,South Park,2026,39
+398,South Park,2027,1
+399,Steel Valley,2016,1
+400,Steel Valley,2019,1
+401,Steel Valley,2020,70
+402,Steel Valley,2021,51
+403,Steel Valley,2022,214
+404,Steel Valley,2023,59
+405,Steel Valley,2024,48
+406,Steel Valley,2025,33
+407,Steel Valley,2026,23
+408,Steel Valley,2027,1
+409,Sto-Rox,2015,16
+410,Sto-Rox,2016,25
+411,Sto-Rox,2017,21
+412,Sto-Rox,2018,30
+413,Sto-Rox,2019,31
+414,Sto-Rox,2020,47
+415,Sto-Rox,2021,58
+416,Sto-Rox,2022,117
+417,Sto-Rox,2023,110
+418,Sto-Rox,2024,35
+419,Sto-Rox,2025,36
+420,Sto-Rox,2026,55
+421,Sto-Rox,2027,8
+422,Upper St Clair,2015,151
+423,Upper St Clair,2016,188
+424,Upper St Clair,2017,152
+425,Upper St Clair,2018,165
+426,Upper St Clair,2019,225
+427,Upper St Clair,2020,169
+428,Upper St Clair,2021,275
+429,Upper St Clair,2022,249
+430,Upper St Clair,2023,163
+431,Upper St Clair,2024,32
+432,Upper St Clair,2025,23
+433,Upper St Clair,2026,29
+434,Upper St Clair,2027,7
+435,West Allegheny,2015,129
+436,West Allegheny,2016,188
+437,West Allegheny,2017,157
+438,West Allegheny,2018,186
+439,West Allegheny,2019,248
+440,West Allegheny,2020,237
+441,West Allegheny,2021,318
+442,West Allegheny,2022,260
+443,West Allegheny,2023,159
+444,West Allegheny,2024,73
+445,West Allegheny,2025,35
+446,West Allegheny,2026,54
+447,West Allegheny,2027,1
+448,West Jefferson Hills,2015,111
+449,West Jefferson Hills,2016,75
+450,West Jefferson Hills,2017,74
+451,West Jefferson Hills,2018,83
+452,West Jefferson Hills,2019,135
+453,West Jefferson Hills,2020,158
+454,West Jefferson Hills,2021,199
+455,West Jefferson Hills,2022,230
+456,West Jefferson Hills,2023,148
+457,West Jefferson Hills,2024,37
+458,West Jefferson Hills,2025,20
+459,West Jefferson Hills,2026,47
+460,West Jefferson Hills,2027,5
+461,West Mifflin Area,2021,121
+462,West Mifflin Area,2022,170
+463,West Mifflin Area,2023,144
+464,West Mifflin Area,2024,63
+465,West Mifflin Area,2025,26
+466,West Mifflin Area,2026,36
+467,West Mifflin Area,2027,6
+468,Wilkinsburg Boro,2015,11
+469,Wilkinsburg Boro,2016,36
+470,Wilkinsburg Boro,2017,85
+471,Wilkinsburg Boro,2018,60
+472,Wilkinsburg Boro,2019,87
+473,Wilkinsburg Boro,2020,79
+474,Wilkinsburg Boro,2021,107
+475,Wilkinsburg Boro,2022,79
+476,Wilkinsburg Boro,2023,102
+477,Wilkinsburg Boro,2024,61
+478,Wilkinsburg Boro,2025,27
+479,Wilkinsburg Boro,2026,71
+480,Wilkinsburg Boro,2027,4
+481,Woodland Hills,2016,49
+482,Woodland Hills,2017,131
+483,Woodland Hills,2018,130
+484,Woodland Hills,2019,217
+485,Woodland Hills,2020,240
+486,Woodland Hills,2021,340
+487,Woodland Hills,2022,449
+488,Woodland Hills,2023,247
+489,Woodland Hills,2024,170
+490,Woodland Hills,2026,173
+491,Woodland Hills,2027,3
